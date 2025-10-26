@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <title>Layout HTML Basic</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="main.css">
+</head>
+<body>
+
+    <div id="main_wrapper">
+        <header id="header">
+            <div class="header-left">
+                <img src="./image/logo1.jpg" alt="Logo"/>
+                <div class="site-title">TRƯỜNG ĐẠI HỌC GIAO THÔNG VẬN TẢI</div>
+            </div>
+            <nav id="menu">
+                <ul>
+                    <li><a href="https://freetuts.net" title="freetuts">Trang chủ</a></li>
+                    <li><a href="https://freetuts.net/hoc-c" title="freetuts">Học C/C++</a></li>
+                    <li><a href="https://freetuts.net/hoc-php" title="freetuts">Học PHP</a></li>
+                    <li><a href="https://freetuts.net/hoc-html-css" title="freetuts">Học HTML</a></li>
+                    <li><a href="https://freetuts.net/hoc-javascript" title="freetuts">Học Javascript</a></li>
+                    <li><a href="#" id="open-register" class="menu-register">Đăng ký</a></li>
+                </ul>
+                <form class="menu-search" action="#" method="get">
+                    <input type="text" name="q" placeholder="Tìm kiếm..." />
+                    <button type="submit">&#128269;</button>
+                </form>
+            </nav>
+            <div class="marquee">
+                <span>Chào mừng bạn đến với website học PHP!</span>
+            </div>
+        </header>
+        <main id="main_content">
+            <aside id="left_sidebar">
+                <button id="show-welcome" class="sidebar-btn">Luyện tập PHP</button>
+                <ul>
+                    <li><a href="#">Bài 1</a></li>
+                    <li><a href="#">Bài 2</a></li>
+                    <li><a href="#">Bài 3</a></li>
+                    <li><a href="#">Bài 4</a></li>
+                    <li><a href="#">Bài 5</a></li>
+                    <li><a href="#">Bài 6</a></li>
+                    <li><a href="#">Bài 7</a></li>
+                    <li><a href="#">Bài 8</a></li>
+                    <li><a href="#">Bài 9</a></li>
+                    <li><a href="#">Bài 10</a></li>
+                </ul>
+            </aside>
+            <section id="content">
+    <div class="welcome-card">
+        <h2>🎉 Chào mừng bạn đến với Website học PHP!</h2>
+        <p style="font-size:1.1rem;color:#288cc4;font-weight:500;margin-bottom:18px;">
+            <span style="background: #e3f2fd; color: #003366; padding: 6px 18px; border-radius: 18px; font-size: 1rem; display: inline-block;">
+                Đăng ký tài khoản ngay để nhận nhiều ưu đãi và tài liệu học miễn phí!
+            </span>
+        </p>
+        <div class="featured-articles">
+    <h3 style="color:#288cc4;margin-bottom:10px;font-size:1.1rem;">🌟 Bài viết nổi bật</h3>
+    <div class="featured-grid">
+        <a href="https://kungfuphp.com/lap-trinh/php-co-ban/lap-trinh-web-la-gi.html" class="featured-item">
+            <img src="image/php1.png" alt="Cài đặt PHP" />
+            <span>Lập trình web là gì</span>
+        </a>
+        <a href="https://kungfuphp.com/lap-trinh/php-co-ban/cai-dat-moi-truong-lap-trinh-php.html" class="featured-item">
+            <img src="image/php1.png" alt="Bài tập PHP" />
+            <span>Cài đặt môi trường lập trình PHP</span>
+        </a>
+        <a href="https://kungfuphp.com/lap-trinh/php-co-ban/bien-pham-vi-bien-cac-loai-bien-trong-php.html" class="featured-item">
+            <img src="image/php1.png" alt="Biến, hàm, mảng" />
+            <span>Làm quen với biến, hàm và mảng trong PHP</span>
+        </a>
+        <a href="https://hocwebchuan.com/tutorial/php/php_form_handing.php" class="featured-item">
+            <img src="image/php1.png" alt="Xử lý form" />
+            <span>Xử lý form và validate dữ liệu với PHP</span>
+        </a>
+    </div>
+</div>
+</section>
+            <aside id="right_sidebar">
+                <div class="info-card">
+                    <h4>Thông báo</h4>
+                    <ul>
+                        <li>Học chăm chỉ mỗi ngày!</li>
+                        <li>Tham gia nhóm hỗ trợ để trao đổi.</li>
+                    </ul>
+                </div>
+            </aside>
+        </main>
+        <footer id="footer">
+    <div class="footer-container">
+        <div class="footer-col">
+            <h4>Liên hệ</h4>
+            <ul>
+                <li>Email: <a href="mailto:support@ut.edu.vn">support@ut.edu.vn</a></li>
+                <li>Hotline: <a href="tel:0123456789">0123 456 789</a></li>
+                <li>Địa chỉ: Số 3 Cầu Giấy, Hà Nội</li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>Kết nối</h4>
+            <div class="footer-social">
+                <a href="http://facfacebook.com/PogDad?locale=vi_VN" title="Facebook"><img src="https://cdn-icons-png.flaticon.com/512/124/124010.png" alt="fb"></a>
+                <a href="https://www.youtube.com/@nhatxuan235" title="YouTube"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png" alt="yt"></a>
+                <a href="https://zalo.me/s/qrwallet" title="Zalo"><img src="https://cdn-icons-png.flaticon.com/512/5968/5968841.png" alt="zalo"></a>
+            </div>
+        </div>
+        <div class="footer-col">
+            <h4>Về chúng tôi</h4>
+            <ul>
+                <li><a href="#">Giới thiệu</a></li>
+                <li><a href="#">Điều khoản sử dụng</a></li>
+                <li><a href="#">Chính sách bảo mật</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-copyright">
+        &copy; 2025 TRƯỜNG ĐẠI HỌC GIAO THÔNG VẬN TẢI | Thiết kế bởi Nhật
+    </div>
+</footer>
+    </div>
+
+    <!-- Modal đăng ký -->
+   <div id="register-modal" class="modal" style="display:none;">
+  <div class="modal-content">
+    <span class="close-modal" id="close-register">&times;</span>
+      <!-- Nút Login with Facebook -->
+    <div class="fb-login">
+      <button class="fb-btn">
+        <img src="https://cdn-icons-png.flaticon.com/512/124/124010.png" alt="fb" />
+        Login with Facebook
+      </button>
+    </div>
+    <!-- Login + Signup chia 2 cột -->
+    <div class="form-container">
+      <!-- Cột Login -->
+      <div class="login-box">
+        <h3>Login</h3>
+        <form>
+          <label>Username</label>
+          <input type="text" required>
+
+          <label>Password</label>
+          <input type="password" required>
+
+        <label class="checkbox-container">
+  <input type="checkbox"> <span>Remember Me</span>
+</label>
+
+          <button type="submit" class="login-btn">Log In</button>
+        </form>
+      </div>
+
+      <!-- Cột Signup -->
+      <div class="signup-box">
+        <h3>Signup for New Account?</h3>
+        <form>
+          <label>User Name *</label>
+          <input type="text" required>
+
+          <label>User Email *</label>
+          <input type="email" required>
+
+          <div class="row">
+            <div class="col">
+              <label>Select Title *</label>
+              <select>
+                <option>Mr.</option>
+                <option>Ms.</option>
+                <option>Mrs.</option>
+              </select>
+            </div>
+            <div class="col">
+              <label>Full name * <small>BLOCK letters</small></label>
+              <input type="text" required>
+            </div>
+          </div>
+
+          <h4>Company detail</h4>
+          <p>Provide detail about your company</p>
+          <label>Company name</label>
+          <input type="text">
+
+          <label class="checkbox-container">
+  <input type="checkbox" required> <span>I agree with registration</span>
+</label>
+
+          <button type="submit" class="register-btn">Register</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+    <script>    
+const baiList = [
+  {
+    title: "Bài 1",
+    question: "Tính và in tổng các số nguyên tố từ 1 đến 100.",
+    answer: `<?php
+$sum = 0;
+for ($i = 2; $i <= 100; $i++) {
+    $isPrime = true;
+    for ($j = 2; $j <= sqrt($i); $j++) {
+        if ($i % $j == 0) {
+            $isPrime = false;
+            break;
+        }
+    }
+    if ($isPrime) $sum += $i;
+}
+echo "Tổng các số nguyên tố từ 1 đến 100 = $sum";
+?>`,
+    run: function() {
+      let sum = 0;
+      for (let i = 2; i <= 100; i++) {
+        let prime = true;
+        for (let j = 2; j <= Math.sqrt(i); j++) {
+          if (i % j === 0) { prime = false; break; }
+        }
+        if (prime) sum += i;
+      }
+      return "Tổng các số nguyên tố từ 1 đến 100 = " + sum;
+    }
+  },
+  {
+    title: "Bài 2",
+    question: "a) Tính T = 1/2 + 2/3 + … + n/(n+1).<br>b) Tính T = 1/2 + 1/4 + … + 1/(n+2), với điều kiện e = 1/(n+2) > 0.0001.",
+    answer: `<?php
+// a)
+$n = 10;
+$T = 0;
+for ($i = 1; $i <= $n; $i++) {
+    $T += $i / ($i + 1);
+}
+echo "T1 = $T<br>";
+
+// b)
+$T = 0;
+$i = 1;
+while (1/($i+2) > 0.0001) {
+    $T += 1/($i+2);
+    $i += 2;
+}
+echo "T2 = $T";
+?>`,
+    run: function(input) {
+      let n = parseInt(input) || 10;
+      let T1 = 0;
+      for (let i = 1; i <= n; i++) T1 += i / (i + 1);
+
+      let T2 = 0;
+      let i = 1;
+      while (1 / (i + 2) > 0.0001) {
+        T2 += 1 / (i + 2);
+        i += 2;
+      }
+      return `T1 = ${T1.toFixed(4)}\nT2 = ${T2.toFixed(4)}`;
+    }
+  },
+  {
+    title: "Bài 3",
+    question: "Nhập vào n. Tính giá trị biểu thức đã cho (ví dụ: tổng bình phương 1²+2²+...+n²).",
+    answer: `<?php
+$n = 5;
+$S = 0;
+for ($i = 1; $i <= $n; $i++) {
+    $S += $i*$i;
+}
+echo "Kết quả = $S";
+?>`,
+    run: function(input) {
+      let n = parseInt(input) || 5;
+      let S = 0;
+      for (let i = 1; i <= n; i++) S += i * i;
+      return "Kết quả = " + S;
+    }
+  },
+  {
+    title: "Bài 4",
+    question: "Nhập vào 1 số cho đến khi nhập vào số 0 thì dừng",
+    answer: `<?php
+// Người dùng nhập dãy số (ví dụ: 5,7,3,0,9)
+$input = "5,7,3,0,9";
+
+// Tách chuỗi thành mảng
+$arr = explode(",", $input);
+
+// Duyệt mảng và dừng khi gặp 0
+echo "Bạn đã nhập: ";
+foreach ($arr as $x) {
+    $x = trim($x);
+    echo $x . " ";
+    if ($x == 0) {
+        echo "\nPhát hiện số 0 => Dừng nhập.";
+        break;
+    }
+}
+?>`,
+    run: function(input) {
+    // Không cần xử lý gì
+    return "Bạn đã nhập: " + input;
+  },
+  afterRender: function() {
+    const inputBox = document.getElementById("user-input");
+    inputBox.addEventListener("input", function() {
+      const values = this.value.split(",").map(x => x.trim());
+      if (values.includes("0")) {
+        this.disabled = true; // khóa ô nhập
+        this.style.background = "#eee";
+        this.style.color = "#888";
+      }
+    });
+  }
+},
+  {
+    title: "Bài 5",
+    question: "Viết hàm kiểm tra xem một số có phải số hoàn hảo hay không.",
+    answer: `<?php
+function isPerfect($n) {
+    $sum = 0;
+    for ($i = 1; $i < $n; $i++) {
+        if ($n % $i == 0) $sum += $i;
+    }
+    return $sum == $n;
+}
+
+$n = 28;
+echo isPerfect($n) ? "$n là số hoàn hảo" : "$n không phải số hoàn hảo";
+?>`,
+    run: function(input) {
+      let n = parseInt(input) || 28;
+      let sum = 0;
+      for (let i = 1; i < n; i++) {
+        if (n % i === 0) sum += i;
+      }
+      return sum === n ? `${n} là số hoàn hảo` : `${n} không phải số hoàn hảo`;
+    }
+  },          
+  {
+    title: "Bài 6",
+    question: "Viết hàm tính giá trị của n giai thừa (n! = n*(n-1)!).",
+    answer: `<?php
+function factorial($n) {
+    $gt = 1;
+    for ($i = 1; $i <= $n; $i++) $gt *= $i;
+    return $gt;
+}
+
+$n = 5;
+echo "$n! = " . factorial($n);
+?>`,
+    run: function(input) {
+      let n = parseInt(input) || 5;
+      let gt = 1;
+      for (let i = 1; i <= n; i++) gt *= i;
+      return `${n}! = ${gt}`;
+    }
+  },
+  {
+    title: "Bài 7",
+    question: "Liệt kê tất cả các ước số của số nguyên dương n.",
+    answer: `<?php
+$n = 36;
+echo "Các ước số của $n: ";
+for ($i = 1; $i <= $n; $i++) {
+    if ($n % $i == 0) echo $i . " ";
+}
+?>`,
+    run: function(input) {
+      let n = parseInt(input) || 36;
+      let uoc = [];
+      for (let i = 1; i <= n; i++) if (n % i === 0) uoc.push(i);
+      return `Các ước số của ${n}: ${uoc.join(", ")}`;
+    }
+  },
+  {
+    title: "Bài 8",
+    question: "Khởi tạo mảng số nguyên 10 phần tử. Đếm và in ra số phần tử âm và dương.",
+    answer: `<?php
+$arr = [1, -2, 3, -4, 5, -6, 7, 8, -9, 10];
+
+$duong = [];
+$am = [];
+
+foreach ($arr as $x) {
+    if ($x >= 0) {
+        $duong[] = $x;
+    } else {
+        $am[] = $x;
+    }
+}
+
+echo "Số dương (" . count($duong) . "): " . implode(", ", $duong) . "<br>";
+echo "Số âm (" . count($am) . "): " . implode(", ", $am);
+?>`,
+    run: function(input) {
+  // input: "1,-2,3,-4,5,-6,7,8,-9,10"
+  let arr = input ? input.split(",").map(Number) : [1, -2, 3, -4, 5, -6, 7, 8, -9, 10];
+
+  let duong = [];
+  let am = [];
+
+  for (let x of arr) {
+    if (x >= 0) duong.push(x);
+    else am.push(x);
+  }
+
+  return `
+  Số dương (${duong.length}): ${duong.join(", ")}
+  Số âm (${am.length}): ${am.join(", ")}
+  `;
+}
+  },
+  {
+    title: "Bài 9",
+    question: "Nhập vào số giây, in ra màn hình dạng giờ:phút:giây (ví dụ 3769 → 01:02:49).",
+    answer: `<?php
+$seconds = 3769;
+$h = floor($seconds / 3600);
+$m = floor(($seconds % 3600) / 60);
+$s = $seconds % 60;
+echo sprintf("%02d:%02d:%02d", $h, $m, $s);
+?>`,
+  run: function(input) {
+  let seconds = parseInt(input);
+  if (isNaN(seconds) || seconds < 0) {
+    return "Vui lòng nhập một số không âm";
+  }
+  let h = Math.floor(seconds / 3600);
+  let m = Math.floor((seconds % 3600) / 60);
+  let s = seconds % 60;
+
+  return `${String(h).padStart(2, "0")}:${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+}
+},
+  {
+    title: "Bài 10",
+    question: "Class PERSON (Họ tên, ngày sinh, quê quán). Tạo class SINHVIEN kế thừa, thêm thuộc tính lớp, rồi in ra thông tin.",
+    answer: `<?php
+class PERSON {
+    public $name, $dob, $address;
+    function __construct($name,$dob,$address) {
+        $this->name=$name; $this->dob=$dob; $this->address=$address;
+    }
+    function show() {
+        echo "Họ tên: $this->name, Ngày sinh: $this->dob, Quê quán: $this->address\\n";
+    }
+}
+
+class SINHVIEN extends PERSON {
+    public $lop;
+    function __construct($name,$dob,$address,$lop) {
+        parent::__construct($name,$dob,$address);
+        $this->lop=$lop;
+    }
+    function show() {
+        parent::show();
+        echo "Lớp: $this->lop";
+    }
+}
+
+$sv = new SINHVIEN("Nguyễn Văn A","01/01/2000","Hà Nội","CNTT1");
+$sv->show();
+?>`,
+    run: function(input) {
+      // input: "Nguyen Van A,01/01/2000,Ha Noi,CNTT1"
+      let parts = input ? input.split(",") : ["Nguyễn Văn A","01/01/2000","Hà Nội","CNTT1"];
+      return `Họ tên: ${parts[0]}\nNgày sinh: ${parts[1]}\nQuê quán: ${parts[2]}\nLớp: ${parts[3]}`;
+    }
+  }
+];
+ 
+
+
+document.querySelectorAll('#left_sidebar a').forEach((a, idx) => {
+  a.addEventListener('click', function(e) {
+    e.preventDefault();
+    const content = document.getElementById('content');
+
+    function escapeHtml(str) {
+      return str.replace(/&/g, "&amp;")
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;")
+                .replace(/"/g, "&quot;")
+                .replace(/'/g, "&#39;");
+    }
+
+    content.innerHTML = `
+      <div class="exercise-card">
+        <h2>${baiList[idx].title}</h2>
+        <p>${baiList[idx].question}</p>
+        <input id="user-input" style="width:100%;padding:8px;margin-top:8px;" placeholder="Nhập input (nếu có)..." />
+        <div style="margin-top:12px;">
+          <button id="show-solution" style="background:#fff;color:#288cc4;padding:8px 16px;border:1px solid #288cc4;border-radius:6px;cursor:pointer;">Lời giải</button>
+          <button id="run-code" style="margin-left:10px;background:#4CAF50;color:#fff;padding:8px 16px;border:none;border-radius:6px;cursor:pointer;">Run</button>
+        </div>
+        <div id="solution" style="display:none;margin-top:18px;background:#f8fafc;border-radius:8px;padding:14px 12px;border:1px dashed #288cc4;">
+          <b>Lời giải mẫu:</b>
+          <pre>${escapeHtml(baiList[idx].answer)}</pre>
+        </div>
+        <div id="output" style="display:none;margin-top:18px;background:#e8f5e9;border-radius:8px;padding:14px 12px;border:1px dashed #4CAF50;">
+          <b>Kết quả chạy:</b>
+          <pre id="output-text"></pre>
+        </div>
+      </div>
+    `;
+
+    document.getElementById('show-solution').onclick = () => {
+      document.getElementById('solution').style.display = 'block';
+    };
+
+    document.getElementById('run-code').onclick = () => {
+      let input = document.getElementById('user-input').value;
+      let result = baiList[idx].run(input);
+      document.getElementById('output-text').textContent = result;
+      document.getElementById('output').style.display = 'block';
+    };
+    if (baiList[idx].afterRender) baiList[idx].afterRender();
+  });
+});
+// Modal đăng ký
+document.getElementById('open-register').onclick = function(e) {
+    e.preventDefault();
+    document.getElementById('register-modal').style.display = 'flex';
+};
+document.getElementById('close-register').onclick = function() {
+    document.getElementById('register-modal').style.display = 'none';
+};
+window.onclick = function(event) {
+    const modal = document.getElementById('register-modal');
+    if (event.target === modal) {
+        modal.style.display = 'none';
+    }
+};
+document.getElementById('show-welcome').onclick = function() {
+    document.getElementById('content').innerHTML = `
+    <div class="welcome-card">
+        <h2>🎉 Chào mừng bạn đến với Website học PHP!</h2>
+        <p style="font-size:1.1rem;color:#288cc4;font-weight:500;margin-bottom:18px;">
+            <span style="background: #e3f2fd; color: #003366; padding: 6px 18px; border-radius: 18px; font-size: 1rem; display: inline-block;">
+                Đăng ký tài khoản ngay để nhận nhiều ưu đãi và tài liệu học miễn phí!
+            </span>
+        </p>
+        <div class="featured-articles">
+            <h3 style="color:#288cc4;margin-bottom:10px;font-size:1.1rem;">🌟 Bài viết nổi bật</h3>
+            <div class="featured-grid">
+                <a href="https://kungfuphp.com/lap-trinh/php-co-ban/lap-trinh-web-la-gi.html" class="featured-item">
+                    <img src="image/php1.png" alt="Cài đặt PHP" />
+                    <span>Lập trình web là gì</span>
+                </a>
+                <a href="https://kungfuphp.com/lap-trinh/php-co-ban/cai-dat-moi-truong-lap-trinh-php.html" class="featured-item">
+                    <img src="image/php1.png" alt="Bài tập PHP" />
+                    <span>Cài đặt môi trường lập trình PHP</span>
+                </a>
+                <a href="https://kungfuphp.com/lap-trinh/php-co-ban/bien-pham-vi-bien-cac-loai-bien-trong-php.html" class="featured-item">
+                    <img src="image/php1.png" alt="Biến, hàm, mảng" />
+                    <span>Làm quen với biến, hàm và mảng trong PHP</span>
+                </a>
+                <a href="https://hocwebchuan.com/tutorial/php/php_form_handing.php" class="featured-item">
+                    <img src="image/php1.png" alt="Xử lý form" />
+                    <span>Xử lý form và validate dữ liệu với PHP</span>
+                </a>
+            </div>
+        </div>
+    </div>
+    `;
+};
+</script>
+</body>
+</html>
